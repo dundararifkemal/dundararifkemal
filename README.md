@@ -22,7 +22,6 @@ control development.
 - Electronics & PCB Design
 - Automotive & Electric Vehicle Technologies
 - Energy Management & Optimization
-- Digital Signal Processing
 
 ## Technical Skills
 
