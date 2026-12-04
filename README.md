@@ -37,7 +37,7 @@ control development.
 
 ## Engineering Experience
 
-**Avionics Team Leader — KAYI UAV TEAM**  
+**Co-Founder & Avionics Team Leader — KAYI UAV TEAM**  
 September 2025 – September 2026
 
 UAV avionics, flight-control system integration,
