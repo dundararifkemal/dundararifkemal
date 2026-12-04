@@ -36,12 +36,13 @@ control development.
 
 ## Engineering Experience
 
-**Co-Founder & Avionics Team Leader — KAYI UAV TEAM**  
+**Avionics Team Leader — KAYI UAV TEAM**  
 September 2025 – September 2026
 
 UAV avionics, flight-control system integration,
 technical testing, and team coordination.
-Qualified as a team for the 2026 SUAS Competition.
+The team qualified for the 24th Annual Student Unmanned
+Aerial Systems (SUAS) Competition in 2026.
 
 **Engineering Intern — Eskişehir Elektrik Elektronik Otomasyon**  
 August 2026
