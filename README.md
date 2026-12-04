@@ -2,25 +2,25 @@
 
 **Electrical & Electronics Engineering Student**
 
-Eskisehir Technical University | 2022–2027 (Expected)
+Eskişehir Technical University | Class of 2027 (Expected)
 
-[LinkedIn](https://www.linkedin.com/in/arifkdundar16/)
-
-## About Me
+## About
 
 I am a final-year Electrical and Electronics Engineering
-student with a focus on control systems, embedded
-applications, and engineering optimization.
+student interested in control systems, embedded systems,
+automotive and electric vehicle technologies, energy
+management, and optimization.
 
 My engineering experience includes UAV avionics,
 industrial automation, PCB design, and embedded
-control applications.
+control development.
 
-## Technical Interests
+## Engineering Interests
 
 - Control Systems & Industrial Automation
 - Embedded Systems & Robotics
 - Electronics & PCB Design
+- Automotive & Electric Vehicle Technologies
 - Energy Management & Optimization
 - Digital Signal Processing
 
@@ -37,21 +37,37 @@ control applications.
 
 ## Engineering Experience
 
-- **Kayi UAV Team** — Avionics Team Leader
-- **Eskisehir Elektrik Elektronik Otomasyon** — Engineering Intern
-- **EMC Electronic** — Engineering Intern
+**Avionics Team Leader — KAYI UAV TEAM**  
+September 2025 – September 2026
+
+UAV avionics, flight-control system integration,
+technical testing, and team coordination.
+Qualified as a team for the 2026 SUAS Competition.
+
+**Engineering Intern — Eskişehir Elektrik Elektronik Otomasyon**  
+August 2026
+
+PLC programming, actuator control, stepper motor
+positioning, and industrial automation.
+
+**R&D Engineering Intern — EMC Electronic**  
+June 2026 – July 2026
+
+PCB design, PWM control, embedded feedback control,
+circuit simulation, and laboratory testing.
 
 ## Research & Thesis
 
-### EV Charging Scheduling & Optimization
+**EV Charging Scheduling & Optimization**
 
-Research on coordinated EV charging, scheduling
+Research on coordinated charging, scheduling
 algorithms, and energy management.
 
-### Hybrid Renewable Energy-Powered EV Charging Station
+**Optimal Sizing and Operation of a Hybrid
+Renewable Energy-Powered EV Charging Station**
 
-Undergraduate thesis focusing on optimal sizing,
-operation, and renewable energy integration.
+Undergraduate thesis focusing on renewable energy
+integration, station sizing, and operational optimization.
 
 ## Contact
 
